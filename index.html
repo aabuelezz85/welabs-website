@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WELABS | Laboratory Consumables & Instrument Maintenance, Saudi Arabia</title>
+<meta name="description" content="WELABS supplies laboratory consumables and provides installation, preventive maintenance and repair for laboratory and medical instruments (HPLC, GC, IC, spectroscopy, lab water systems) across Saudi Arabia.">
+<meta property="og:title" content="WELABS | Precision Supplies & Reliable Maintenance">
+<meta property="og:description" content="Laboratory consumables and instrument maintenance for laboratories, hospitals and research centres in Saudi Arabia.">
+<meta name="theme-color" content="#0B2E58">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2E58; --navy-2:#0F3A6E; --blue:#1E63C0; --teal:#0AA3AE; --teal-d:#07818A;
+  --ink:#14233A; --muted:#506078; --line:#DCE4EE; --bg:#F5F8FB; --white:#FCFDFE;
+  --radius:14px; --shadow:0 10px 30px rgba(11,46,88,.08);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+html[lang="ar"]{ --font:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif; }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{overflow-x:clip;margin:0;font-family:var(--font);color:var(--ink);background:var(--white);line-height:1.6;font-size:16px}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:8px;top:8px;background:var(--navy);color:#fff;padding:8px 14px;z-index:100;transform:translateY(-200%)}
+.skip:focus{transform:none}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(252,253,254,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.brand img{width:40px;height:auto}
+.brand .wm{font-family:'Inter',sans-serif;font-weight:800;font-size:22px;letter-spacing:.06em;line-height:1}
+.brand .wm span{color:var(--blue)}
+.brand small{display:block;white-space:nowrap;font-size:10.5px;letter-spacing:.08em;color:var(--muted);font-weight:600;margin-top:3px;text-transform:uppercase}
+html[lang="ar"] .brand small{letter-spacing:0;font-size:11.5px;text-transform:none}
+nav.main{margin-inline-start:auto;display:flex;gap:4px}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:500;font-size:14.5px;padding:8px 10px;border-radius:8px}
+nav.main a:hover{background:var(--bg);color:var(--blue)}
+.actions{display:flex;gap:10px;align-items:center}
+.lang{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:600 14px var(--font);color:var(--navy);cursor:pointer}
+.lang:hover{border-color:var(--blue)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:12px 20px;font:600 15px var(--font);text-decoration:none;cursor:pointer;border:2px solid transparent;transition:.15s}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--navy)}
+.btn.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.btn.teal{background:var(--teal);color:#fff}
+.btn.teal:hover{background:var(--teal-d)}
+.btn.sm{padding:8px 14px;font-size:14px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:7px 10px;cursor:pointer;color:var(--navy);font-size:18px}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#0E3B73 55%,#12508F 100%);color:#fff;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -120px -160px auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(10,163,174,.35),transparent 65%)}
+html[dir="rtl"] .hero:after{inset:auto auto -160px -120px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .95fr;gap:48px;align-items:center;padding-top:84px;padding-bottom:92px;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7FE3EA;margin-bottom:14px}
+html[lang="ar"] .eyebrow{letter-spacing:0;font-size:14px}
+.hero h1{font-size:clamp(34px,4.6vw,54px);line-height:1.1;margin:0 0 18px;font-weight:800;letter-spacing:-.01em}
+html[lang="ar"] .hero h1{line-height:1.35;letter-spacing:0}
+.hero p.lead{font-size:18.5px;color:#D6E3F3;max-width:620px;margin:0 0 30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:28px}
+.hero-card h2{font-size:15px;margin:0 0 16px;color:#BFD4EE;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+html[lang="ar"] .hero-card h2{letter-spacing:0;text-transform:none;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 13px;border-radius:999px;font-size:14px;font-weight:500}
+.hero-card .sep{height:1px;background:rgba(255,255,255,.15);margin:20px 0}
+.hero-card .kv{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:#DCE8F6}
+.hero-card .kv b{color:#fff}
+.dot{flex:0 0 10px;height:10px;border-radius:50%;background:var(--teal);margin-top:7px}
+
+/* sections */
+section{padding:88px 0}
+section.alt{background:var(--bg)}
+.sec-head{max-width:760px;margin-bottom:44px}
+.sec-head .eyebrow{color:var(--teal-d)}
+.sec-head h2{font-size:clamp(28px,3.2vw,38px);line-height:1.2;margin:0 0 12px;color:var(--navy)}
+html[lang="ar"] .sec-head h2{line-height:1.4}
+.sec-head p{color:var(--muted);font-size:17px;margin:0}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;color:var(--navy);font-size:19px}
+.card p{margin:0;color:var(--muted)}
+.icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:#E8F1FB;color:var(--blue);margin-bottom:16px}
+.icon.t{background:#E2F6F7;color:var(--teal-d)}
+.icon svg{width:26px;height:26px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.about .text p{font-size:17px;color:#2E3E57;margin:0 0 16px}
+.mv{display:grid;gap:16px}
+.mv .card{border-inline-start:4px solid var(--teal)}
+.mv .card.v{border-inline-start-color:var(--blue)}
+.label{font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-d);margin-bottom:6px;display:block}
+html[lang="ar"] .label{letter-spacing:0;font-size:14px}
+.values{margin-top:36px}
+.value{display:flex;gap:14px;align-items:flex-start}
+.value .n{font-weight:800;color:var(--teal);font-size:22px;line-height:1.2;font-family:'Inter',sans-serif}
+
+/* sectors */
+.sector{display:flex;flex-direction:column;position:relative;overflow:hidden}
+.sector .tag{position:absolute;top:18px;inset-inline-end:18px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#E2F6F7;color:var(--teal-d)}
+.sector .tag.soon{background:#FFF3DC;color:#8A5A00}
+.sector ul{margin:14px 0 0;padding-inline-start:20px;color:#2E3E57}
+.sector li{margin:5px 0}
+.sector .more{margin-top:auto;padding-top:18px}
+.sector .more a{font-weight:600;text-decoration:none}
+.sector.feature{border-top:4px solid var(--blue)}
+.sector.feature.t{border-top-color:var(--teal)}
+.sector.feature.s{border-top-color:#9DB2CC}
+
+/* maintenance */
+.maint{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.scope div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.scope div:before{content:"";flex:0 0 8px;height:8px;border-radius:50%;background:var(--teal);margin-top:9px}
+.team{background:var(--navy);color:#fff;border-radius:var(--radius);padding:28px;margin-top:22px}
+.team h3{margin:0 0 6px;font-size:18px}
+.team p{margin:0;color:#C9D8EB}
+.people{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.person{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:8px 14px 8px 8px;border-radius:999px}
+html[dir="rtl"] .person{padding:8px 8px 8px 14px}
+.avatar{width:34px;height:34px;border-radius:50%;background:var(--teal);display:grid;place-items:center;font-weight:700;font-family:'Inter',sans-serif;font-size:14px}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{position:relative;padding-top:56px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;inset-inline-start:0;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-family:'Inter',sans-serif}
+.step h3{margin:0 0 6px;color:var(--navy);font-size:18px}
+.step p{margin:0;color:var(--muted)}
+
+/* clients */
+.clients{display:flex;flex-wrap:wrap;gap:12px}
+.clients span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 18px;font-weight:600;color:var(--navy)}
+
+/* suppliers band */
+.band{background:linear-gradient(120deg,#0A6F7A,var(--teal));color:#fff;border-radius:20px;padding:44px;display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+.band h2{margin:0 0 10px;font-size:clamp(26px,3vw,34px);line-height:1.25}
+.band p{margin:0 0 14px;color:#E3F7F8}
+.band ul{margin:0;padding-inline-start:20px}
+.band li{margin:6px 0}
+.band .box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:24px}
+.band .box h3{margin:0 0 8px}
+.band .note{font-size:13.5px;color:#D3F0F2;margin-top:12px}
+
+/* downloads */
+.dl{display:flex;gap:16px;align-items:center}
+.dl .fi{flex:0 0 52px;height:60px;border-radius:8px;background:#FDECEC;color:#B3261E;display:grid;place-items:center;font:800 13px 'Inter',sans-serif}
+.dl .fi.g{background:#EEF2F7;color:#7A8AA0}
+.dl h3{font-size:17px;margin:0 0 4px}
+.dl .meta{font-size:13.5px;color:var(--muted)}
+.dl .go{margin-inline-start:auto}
+.pending{font-size:13px;font-weight:600;color:#8A5A00;background:#FFF3DC;border-radius:999px;padding:5px 11px;white-space:nowrap}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.info .row{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.info .row:last-child{border-bottom:0}
+.info .k{min-width:110px;color:var(--muted);font-weight:600;font-size:14.5px}
+.info .v{font-weight:600;color:var(--navy)}
+.tbd{color:#8A5A00;font-weight:600}
+form .grid{gap:16px}
+.field label{display:block;font-weight:600;font-size:14px;margin-bottom:6px;color:var(--navy)}
+.field label .req{color:#B3261E}
+.field input,.field select,.field textarea{width:100%;font:15px var(--font);padding:12px 14px;border:1px solid #C9D5E3;border-radius:10px;background:#fff;color:var(--ink)}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px rgba(30,99,192,.15)}
+.full{grid-column:1/-1}
+.form-foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.small{font-size:13.5px;color:var(--muted)}
+.notice{display:none;margin-top:14px;padding:14px 16px;border-radius:10px;font-size:14.5px}
+.notice.ok{display:block;background:#E2F6F7;color:#05555C}
+.notice.err{display:block;background:#FDECEC;color:#8C1D18}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0;pointer-events:none}
+
+/* footer */
+footer{background:#081F3D;color:#B8C7DB;padding:56px 0 28px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+footer h4{color:#fff;margin:0 0 12px;font-size:15px}
+footer a{color:#B8C7DB;text-decoration:none}
+footer a:hover{color:#fff}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin:7px 0}
+footer .fb{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+footer .fb img{width:44px}
+footer .fb .wm{color:#fff;font:800 22px 'Inter',sans-serif;letter-spacing:.06em}
+footer .fb .wm span{color:var(--teal)}
+footer .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:36px;padding-top:20px;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media (max-width:1480px){ .brand small{display:none} }
+@media (max-width:1020px){
+  nav.main{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;padding:10px 24px 18px;border-bottom:1px solid var(--line)}
+  nav.main.open{display:flex}
+  .menu-btn{display:block;margin-inline-start:auto}
+  .actions .btn{display:none}
+  .hero .wrap,.about,.maint,.contact,.band{grid-template-columns:1fr}
+  .g3,.g4,.steps{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  section{padding:64px 0}
+  .g2,.g3,.g4,.steps,.scope{grid-template-columns:1fr}
+  .band{padding:28px}
+  .dl{flex-wrap:wrap}
+  .dl .go{margin-inline-start:0}
+  footer .cols{grid-template-columns:1fr}
+  .brand small{display:none}
+}
+@media print{header.top,.menu-btn,form,.hero .cta{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="WELABS home">
+      <img src="assets/emblem.png" alt="WELABS emblem" width="40" height="43">
+      <div><div class="wm">WE<span>LABS</span></div><small data-i18n="descriptor">Laboratory Consumables &amp; Instrument Maintenance</small></div>
+    </a>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#maintenance" data-i18n="nav_maint">Maintenance</a>
+      <a href="#suppliers" data-i18n="nav_suppliers">Suppliers</a>
+      <a href="#downloads" data-i18n="nav_downloads">Downloads</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+      <a class="btn primary sm" href="#contact" data-type="quote" data-i18n="cta_quote">Request a quote</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" data-i18n="hero_eyebrow">Riyadh · Kingdom of Saudi Arabia</span>
+      <h1 data-i18n="hero_title">Precision supplies &amp; reliable maintenance for your laboratory</h1>
+      <p class="lead" data-i18n="hero_lead">WELABS supports laboratories, hospitals, research centres and industrial facilities with laboratory consumables and specialist installation and maintenance services for laboratory and medical instruments.</p>
+      <div class="cta">
+        <a class="btn teal" href="#contact" data-type="quote" data-i18n="cta_quote">Request a quote</a>
+        <a class="btn ghost" href="#contact" data-type="service" data-i18n="cta_service">Book a service visit</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h2 data-i18n="hero_card_title">Instrument expertise</h2>
+      <div class="chips">
+        <span class="chip">HPLC</span><span class="chip">GC</span><span class="chip">IC</span>
+        <span class="chip" data-i18n="chip_spec">Spectroscopy</span>
+        <span class="chip" data-i18n="chip_chrom">Chromatography</span>
+        <span class="chip" data-i18n="chip_water">Lab water systems</span>
+        <span class="chip" data-i18n="chip_ppm">PPM visits</span>
+        <span class="chip" data-i18n="chip_install">Installation projects</span>
+      </div>
+      <div class="sep"></div>
+      <div class="kv"><span class="dot"></span><div data-i18n="hero_kv1"><b>All laboratory consumables</b> from one supply partner.</div></div>
+      <div class="kv" style="margin-top:10px"><span class="dot"></span><div data-i18n="hero_kv2"><b>Preventive and corrective maintenance</b> that keeps critical work running.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about">
+      <div class="text">
+        <div class="sec-head" style="margin-bottom:22px">
+          <span class="eyebrow" data-i18n="about_eyebrow">About WELABS</span>
+          <h2 data-i18n="about_title">A dedicated partner for continuous laboratory operation</h2>
+        </div>
+        <p data-i18n="about_p1">WELABS was founded to deliver specialised solutions focused on the two essentials of continuous laboratory operation: supplying high-quality consumables, and providing installation, maintenance and repair services for precision instruments and equipment.</p>
+        <p data-i18n="about_p2">Accurate laboratory results depend on two things: the quality of the consumables used, and the uninterrupted performance of the instruments. Our technical team is dedicated to keeping our clients' laboratories running safely and precisely.</p>
+      </div>
+      <div class="mv">
+        <div class="card v"><span class="label" data-i18n="vision_l">Vision</span><p data-i18n="vision">To be a leading supplier and service partner for laboratory consumables and for the maintenance of medical and laboratory instruments in the region, through high quality standards and dependable technical support.</p></div>
+        <div class="card"><span class="label" data-i18n="mission_l">Mission</span><p data-i18n="mission">To support the healthcare and research sectors with reliable consumable products and fast preventive and corrective maintenance services that ensure the continuity and accuracy of critical work.</p></div>
+      </div>
+    </div>
+    <div class="grid g3 values">
+      <div class="value"><span class="n">01</span><div><h3 style="margin:0 0 4px;color:var(--navy);font-size:18px" data-i18n="v1">Precision &amp; quality</h3><p style="margin:0;color:var(--muted)" data-i18n="v1d">Selecting dependable consumables and materials from established manufacturers.</p></div></div>
+      <div class="value"><span class="n">02</span><div><h3 style="margin:0 0 4px;color:var(--navy);font-size:18px" data-i18n="v2">Rapid response</h3><p style="margin:0;color:var(--muted)" data-i18n="v2d">Respecting our clients' laboratory time with prompt maintenance support.</p></div></div>
+      <div class="value"><span class="n">03</span><div><h3 style="margin:0 0 4px;color:var(--navy);font-size:18px" data-i18n="v3">Reliability</h3><p style="margin:0;color:var(--muted)" data-i18n="v3d">Working to recognised technical and safety practices on every job.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES / SECTORS -->
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="svc_eyebrow">What we do</span>
+      <h2 data-i18n="svc_title">Three business lines, one laboratory partner</h2>
+      <p data-i18n="svc_lead">From day-to-day consumables to instrument uptime, WELABS gives laboratories a single point of contact.</p>
+    </div>
+    <div class="grid g3">
+      <article class="card sector feature">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 15h10"/></svg></div>
+        <h3 data-i18n="s1_t">Laboratory consumables</h3>
+        <p data-i18n="s1_d">Supply and distribution of all laboratory consumables and related accessories.</p>
+        <ul>
+          <li data-i18n="s1_a">Plastic and glass consumables: tubes, containers, slides, filters, pipettes and tips</li>
+          <li data-i18n="s1_b">Reagents and solutions for diagnostic and research use</li>
+          <li data-i18n="s1_c">Reference materials and quality-control standards</li>
+          <li data-i18n="s1_d2">Laboratory safety and personal protective supplies</li>
+          <li data-i18n="s1_e">Instrument accessories and consumable parts</li>
+        </ul>
+        <div class="more"><a href="#contact" data-type="quote" data-i18n="s1_cta">Request a consumables quote →</a></div>
+      </article>
+      <article class="card sector feature t">
+        <div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+        <h3 data-i18n="s2_t">Instrument &amp; medical equipment maintenance</h3>
+        <p data-i18n="s2_d">Installation, preventive maintenance and repair for laboratory and medical equipment.</p>
+        <ul>
+          <li data-i18n="s2_a">Installation and maintenance projects for equipment and laboratories</li>
+          <li data-i18n="s2_b">Planned preventive maintenance (PPM) visits and contracts</li>
+          <li data-i18n="s2_c">Corrective maintenance and troubleshooting</li>
+          <li data-i18n="s2_e">HPLC, GC, IC, spectroscopy and lab water systems</li>
+        </ul>
+        <div class="more"><a href="#maintenance" data-i18n="s2_cta">See maintenance scope →</a></div>
+      </article>
+      <article class="card sector feature s">
+        <span class="tag soon" data-i18n="soon">Coming soon</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 10h3l1.5-3 2 6 1.5-3h2"/></svg></div>
+        <h3 data-i18n="s3_t">Medical &amp; laboratory equipment supply</h3>
+        <p data-i18n="s3_d">We are building partnerships with manufacturers and authorised distributors to source medical and laboratory equipment for our clients.</p>
+        <ul>
+          <li data-i18n="s3_a">Equipment sourcing and procurement support</li>
+          <li data-i18n="s3_b">Supply backed by local installation and after-sales service</li>
+          <li data-i18n="s3_c">Available once the required Saudi licences are in place</li>
+        </ul>
+        <div class="more"><a href="#contact" data-type="equipment" data-i18n="s3_cta">Register your interest →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- MAINTENANCE -->
+<section id="maintenance">
+  <div class="wrap">
+    <div class="maint">
+      <div>
+        <div class="sec-head" style="margin-bottom:24px">
+          <span class="eyebrow" data-i18n="m_eyebrow">Maintenance &amp; technical services</span>
+          <h2 data-i18n="m_title">Keeping your instruments accurate and available</h2>
+          <p data-i18n="m_lead">Our maintenance team covers the full equipment life cycle, from installation and commissioning to scheduled preventive visits and fast corrective repair.</p>
+        </div>
+        <div class="team">
+          <h3 data-i18n="team_t">Maintenance team</h3>
+          <p data-i18n="team_d">Installation, PPM and repair work is delivered by our maintenance team.</p>
+          <div class="people">
+            <div class="person"><span class="avatar">MT</span><span data-i18n="p1">Mohamed Tawfeek</span></div>
+            <div class="person"><span class="avatar">M</span><span data-i18n="p2">Mostafa</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="scope">
+          <div data-i18n="sc1">Installation &amp; commissioning projects</div>
+          <div data-i18n="sc2">PPM visits &amp; service contracts</div>
+          <div data-i18n="sc3">Corrective maintenance &amp; repair</div>
+          <div data-i18n="sc4">HPLC systems</div>
+          <div data-i18n="sc5">Gas chromatography (GC)</div>
+          <div data-i18n="sc6">Ion chromatography (IC)</div>
+          <div data-i18n="sc7">Spectroscopy instruments</div>
+          <div data-i18n="sc8">Chromatography systems</div>
+          <div data-i18n="sc9">Laboratory water purification systems</div>
+          <div data-i18n="sc10">Calibration &amp; performance checks</div>
+          <div data-i18n="sc11">Spare parts supply</div>
+          <div data-i18n="sc12">Laboratory gas &amp; utility lines</div>
+        </div>
+        <p class="small" style="margin-top:14px" data-i18n="m_note">Coverage for a specific make and model is confirmed with each request.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:72px">
+      <div class="sec-head" style="margin-bottom:32px">
+        <span class="eyebrow" data-i18n="how_eyebrow">How we work</span>
+        <h2 data-i18n="how_title">From request to follow-up</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3 data-i18n="st1">Send your request</h3><p data-i18n="st1d">Share the items you need or the instrument and the issue, using the form below.</p></div>
+        <div class="step"><h3 data-i18n="st2">Assessment &amp; quotation</h3><p data-i18n="st2d">We confirm specifications or diagnose the requirement and send a clear quotation.</p></div>
+        <div class="step"><h3 data-i18n="st3">Delivery or service visit</h3><p data-i18n="st3d">Products are delivered, or our team carries out the installation or service work.</p></div>
+        <div class="step"><h3 data-i18n="st4">Report &amp; follow-up</h3><p data-i18n="st4d">You receive a service report, and we schedule the next preventive visit where agreed.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE SERVE + WHY -->
+<section class="alt" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="who_eyebrow">Who we serve</span>
+      <h2 data-i18n="who_title">Built for laboratories across the Kingdom</h2>
+    </div>
+    <div class="clients">
+      <span data-i18n="c1">Hospitals</span><span data-i18n="c2">Medical &amp; clinical laboratories</span><span data-i18n="c3">Research centres &amp; universities</span><span data-i18n="c4">Pharmaceutical &amp; QC laboratories</span><span data-i18n="c5">Industrial laboratories</span><span data-i18n="c6">Water &amp; environmental laboratories</span><span data-i18n="c7">Food testing laboratories</span>
+    </div>
+    <div class="grid g4" style="margin-top:48px">
+      <div class="card"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div><h3 data-i18n="w1">Specialised focus</h3><p data-i18n="w1d">A clear focus on consumables and instrument service means deeper expertise and faster delivery.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 4a3 3 0 0 1 0 6M21 20a6 6 0 0 0-4-5.6"/></svg></div><h3 data-i18n="w2">Technical team</h3><p data-i18n="w2d">Hands-on experience with analytical instruments, from chromatography to lab water systems.</p></div>
+      <div class="card"><div class="icon t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3 data-i18n="w3">Careful sourcing</h3><p data-i18n="w3d">Products from established manufacturers, with product documentation available on request.</p></div>
+      <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3 data-i18n="w4">Flexible contracts</h3><p data-i18n="w4d">Maintenance options sized to each laboratory: one-off visits, PPM plans or annual contracts.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPLIERS -->
+<section id="suppliers">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <span class="eyebrow" style="color:#CFF6F8" data-i18n="sup_eyebrow">For manufacturers &amp; suppliers</span>
+        <h2 data-i18n="sup_title">Partner with WELABS in Saudi Arabia</h2>
+        <p data-i18n="sup_lead">We welcome manufacturers and distributors of laboratory consumables, analytical instruments and medical equipment who are looking for a committed local partner.</p>
+        <ul>
+          <li data-i18n="sup_a">Direct access to laboratories, hospitals and research facilities in the Kingdom</li>
+          <li data-i18n="sup_b">Local technical team for installation, PPM and after-sales service</li>
+          <li data-i18n="sup_c">Structured supplier onboarding, documentation and follow-up</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3 data-i18n="sup_box_t">Introduce your company</h3>
+        <p data-i18n="sup_box_d">Send us your company profile, product range and catalogue link. We review every submission and reply to suitable partners.</p>
+        <a class="btn primary" href="#contact" data-type="supplier" data-i18n="sup_cta" style="background:var(--navy)">Submit a supplier enquiry</a>
+        <p class="note" data-i18n="sup_note">Distribution of regulated medical devices follows Saudi Food &amp; Drug Authority (SFDA) requirements.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOWNLOADS -->
+<section id="downloads" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="dl_eyebrow">Downloads</span>
+      <h2 data-i18n="dl_title">Company documents</h2>
+      <p data-i18n="dl_lead">Approved documents for customers and suppliers. Other documents are shared on request.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card dl"><div class="fi">PDF</div><div><h3 data-i18n="dl1">Company overview (English)</h3><div class="meta" data-i18n="dl1m">2 pages · services, maintenance scope, contact</div></div><a class="btn primary sm go" href="downloads/WELABS_Company_Overview_EN.pdf" download data-i18n="dl_btn">Download</a></div>
+      <div class="card dl"><div class="fi">PDF</div><div><h3 data-i18n="dl2">Company overview (Arabic)</h3><div class="meta" data-i18n="dl2m">2 pages · Arabic edition</div></div><a class="btn primary sm go" href="downloads/WELABS_Company_Overview_AR.pdf" download data-i18n="dl_btn">Download</a></div>
+      <div class="card dl"><div class="fi g">DOC</div><div><h3 data-i18n="dl3">Registration documents (CR, VAT)</h3><div class="meta" data-i18n="dl3m">Will be published here once issued</div></div><span class="pending go" data-i18n="pending">Pending</span></div>
+      <div class="card dl"><div class="fi g">PDF</div><div><h3 data-i18n="dl4">Product catalogues &amp; price lists</h3><div class="meta" data-i18n="dl4m">Shared on request for your specific needs</div></div><a class="btn sm go" href="#contact" data-type="catalogue" style="border-color:var(--blue);color:var(--blue)" data-i18n="dl_req">Request</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <div class="sec-head" style="margin-bottom:24px">
+          <span class="eyebrow" data-i18n="ct_eyebrow">Contact</span>
+          <h2 data-i18n="ct_title">Request a quote or a service visit</h2>
+          <p data-i18n="ct_lead">Tell us what you need and our team will get back to you.</p>
+        </div>
+        <div class="info card">
+          <div class="row"><span class="k" data-i18n="k_loc">Location</span><span class="v" data-i18n="v_loc">Riyadh, Kingdom of Saudi Arabia</span></div>
+          <div class="row"><span class="k" data-i18n="k_email">Email</span><span class="v" id="cEmail"></span></div>
+          <div class="row"><span class="k" data-i18n="k_phone">Phone</span><span class="v" id="cPhone"></span></div>
+          <div class="row"><span class="k" data-i18n="k_cr">CR No.</span><span class="v" id="cCR"></span></div>
+          <div class="row"><span class="k" data-i18n="k_vat">VAT No.</span><span class="v" id="cVAT"></span></div>
+        </div>
+      </div>
+      <form id="reqForm" class="card" novalidate>
+        <div class="grid g2">
+          <div class="field full"><label for="f_type"><span data-i18n="f_type">Request type</span> <span class="req">*</span></label>
+            <select id="f_type" name="type" required>
+              <option value="quote" data-i18n="o_quote">Quotation: laboratory consumables</option>
+              <option value="service" data-i18n="o_service">Maintenance or service visit</option>
+              <option value="install" data-i18n="o_install">Installation project</option>
+              <option value="ppm" data-i18n="o_ppm">PPM / maintenance contract</option>
+              <option value="equipment" data-i18n="o_equipment">Equipment supply (register interest)</option>
+              <option value="catalogue" data-i18n="o_catalogue">Catalogue or price list request</option>
+              <option value="supplier" data-i18n="o_supplier">Supplier / manufacturer partnership</option>
+              <option value="other" data-i18n="o_other">Other</option>
+            </select></div>
+          <div class="field"><label for="f_name"><span data-i18n="f_name">Full name</span> <span class="req">*</span></label><input id="f_name" name="name" required autocomplete="name"></div>
+          <div class="field"><label for="f_org"><span data-i18n="f_org">Organisation</span> <span class="req">*</span></label><input id="f_org" name="org" required autocomplete="organization"></div>
+          <div class="field"><label for="f_email"><span data-i18n="f_email">Email</span> <span class="req">*</span></label><input id="f_email" name="email" type="email" required autocomplete="email" dir="ltr"></div>
+          <div class="field"><label for="f_phone" data-i18n="f_phone">Phone / WhatsApp</label><input id="f_phone" name="phone" type="tel" autocomplete="tel" dir="ltr"></div>
+          <div class="field"><label for="f_city" data-i18n="f_city">City</label><input id="f_city" name="city"></div>
+          <div class="field"><label for="f_ref" data-i18n="f_ref">Instrument make/model or item codes</label><input id="f_ref" name="ref"></div>
+          <div class="field full"><label for="f_msg"><span data-i18n="f_msg">Details of your request</span> <span class="req">*</span></label><textarea id="f_msg" name="message" required data-ph="f_msg_ph" placeholder="Items and quantities, or a description of the instrument issue, preferred visit dates, etc."></textarea></div>
+          <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        </div>
+        <div class="form-foot">
+          <button class="btn primary" type="submit" data-i18n="f_send">Send request</button>
+          <span class="small" data-i18n="f_privacy">We use your details only to reply to this request.</span>
+        </div>
+        <div class="notice" id="formNotice" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="fb"><img src="assets/emblem_on_dark.png" alt="" width="44"><span class="wm">WE<span>LABS</span></span></div>
+        <p style="margin:0 0 6px" data-i18n="f_tag">Precision Supplies &amp; Reliable Maintenance</p>
+        <p style="margin:0" class="arname">وي لابز للمستهلكات المخبرية وصيانة الأجهزة</p>
+      </div>
+      <div>
+        <h4 data-i18n="ft_links">Explore</h4>
+        <ul>
+          <li><a href="#services" data-i18n="nav_services">Services</a></li>
+          <li><a href="#maintenance" data-i18n="nav_maint">Maintenance</a></li>
+          <li><a href="#suppliers" data-i18n="nav_suppliers">Suppliers</a></li>
+          <li><a href="#downloads" data-i18n="nav_downloads">Downloads</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="nav_contact">Contact</h4>
+        <ul>
+          <li data-i18n="v_loc">Riyadh, Kingdom of Saudi Arabia</li>
+          <li id="fEmail"></li>
+          <li><a href="#contact" data-i18n="cta_quote">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal"><span>© <span id="yr">2026</span> WELABS. <span data-i18n="rights">All rights reserved.</span></span><span id="fLegal"></span></div>
+  </div>
+</footer>
+
+<script>
+/* ===== Site settings: fill these in before going live ===== */
+const CONFIG = {
+  email: "welabs.ksa@outlook.com", // mailbox that receives requests, e.g. "info@welabs.sa" (only once the domain is live)
+  phone: "",          // e.g. "+966 5X XXX XXXX"
+  cr: "",             // Commercial Registration number
+  vat: "",            // VAT registration number
+  formEndpoint: ""    // optional: Formspree/other endpoint URL; leave empty to use the visitor's email app
+};
+
+const AR = {
+  skip:"تخطَّ إلى المحتوى",
+  descriptor:"للمستهلكات المخبرية وصيانة الأجهزة",
+  nav_about:"من نحن", nav_services:"خدماتنا", nav_maint:"الصيانة", nav_suppliers:"الموردون", nav_downloads:"التنزيلات", nav_contact:"تواصل معنا",
+  cta_quote:"اطلب عرض سعر", cta_service:"احجز زيارة صيانة",
+  hero_eyebrow:"الرياض · المملكة العربية السعودية",
+  hero_title:"دقة المورد.. وكفاءة الصيانة لمختبرك",
+  hero_lead:"تدعم وي لابز المختبرات والمستشفيات والمراكز البحثية والمنشآت الصناعية بالمستهلكات المخبرية وبخدمات متخصصة لتركيب وصيانة الأجهزة المخبرية والطبية.",
+  hero_card_title:"خبرة في الأجهزة",
+  chip_spec:"أجهزة التحليل الطيفي", chip_chrom:"أنظمة الكروماتوغرافيا", chip_water:"أنظمة المياه المخبرية", chip_ppm:"زيارات الصيانة الوقائية", chip_install:"مشاريع التركيب",
+  hero_kv1:"<b>جميع المستهلكات المخبرية</b> من شريك توريد واحد.",
+  hero_kv2:"<b>صيانة وقائية وعلاجية</b> تضمن استمرارية الأعمال الحيوية.",
+  about_eyebrow:"عن وي لابز",
+  about_title:"شريك متخصص لاستمرارية العمل المخبري",
+  about_p1:"تأسست وي لابز لتقديم حلول متخصصة تركز على المقومين الأساسيين لاستمرارية العمل المخبري: توفير المستهلكات عالية الجودة، وتقديم خدمات تركيب وصيانة وإصلاح الأجهزة والمعدات الدقيقة.",
+  about_p2:"تعتمد دقة النتائج المخبرية على أمرين: جودة المواد الاستهلاكية المستخدمة، وكفاءة عمل الأجهزة دون توقف. لذلك يكرّس فريقنا الفني جهوده لضمان تشغيل مختبرات عملائنا بأعلى درجات الأمان والدقة.",
+  vision_l:"الرؤية", mission_l:"الرسالة",
+  vision:"أن نكون من المورّدين وشركاء الخدمة الرائدين في المنطقة في مجال المستهلكات المخبرية وصيانة الأجهزة الطبية والمخبرية، من خلال معايير جودة عالية ودعم فني يُعتمد عليه.",
+  mission:"دعم القطاعات الصحية والبحثية بمنتجات استهلاكية موثوقة وخدمات صيانة وقائية وعلاجية سريعة تضمن استمرارية ودقة الأعمال الحيوية.",
+  v1:"الدقة والجودة", v1d:"اختيار مستهلكات ومواد موثوقة من مصنّعين معروفين.",
+  v2:"الاستجابة السريعة", v2d:"نقدّر أهمية وقت المختبرات ونقدّم دعم صيانة سريعاً.",
+  v3:"الموثوقية", v3d:"الالتزام بالممارسات الفنية ومعايير السلامة المعترف بها في كل عمل.",
+  svc_eyebrow:"ماذا نقدّم", svc_title:"ثلاثة مجالات عمل.. وشريك مخبري واحد",
+  svc_lead:"من المستهلكات اليومية إلى ضمان جاهزية الأجهزة، توفّر وي لابز للمختبرات نقطة تواصل واحدة.",
+  s1_t:"المستهلكات المخبرية", s1_d:"توريد وتوزيع جميع المستهلكات المخبرية وملحقاتها.",
+  s1_a:"المستهلكات البلاستيكية والزجاجية: الأنابيب والحاويات والشرائح والمرشحات والماصات وأطرافها",
+  s1_b:"الكواشف والمحاليل للاستخدامات التشخيصية والبحثية", s1_c:"المواد المرجعية ومعايير ضبط الجودة",
+  s1_d2:"مستلزمات السلامة والحماية الشخصية للمختبرات", s1_e:"ملحقات الأجهزة وقطعها الاستهلاكية",
+  s1_cta:"اطلب عرض سعر للمستهلكات ←",
+  s2_t:"صيانة الأجهزة المخبرية والطبية", s2_d:"تركيب وصيانة وقائية وإصلاح للأجهزة والمعدات المخبرية والطبية.",
+  s2_a:"مشاريع تركيب وصيانة الأجهزة والمختبرات", s2_b:"زيارات وعقود الصيانة الوقائية المخططة (PPM)", s2_c:"الصيانة العلاجية وتشخيص الأعطال",
+  s2_e:"أجهزة HPLC وGC وIC والتحليل الطيفي وأنظمة المياه المخبرية", s2_cta:"اطّلع على نطاق الصيانة ←",
+  soon:"قريباً",
+  s3_t:"توريد الأجهزة الطبية والمخبرية", s3_d:"نعمل على بناء شراكات مع المصنّعين والموزعين المعتمدين لتوفير الأجهزة الطبية والمخبرية لعملائنا.",
+  s3_a:"دعم توفير الأجهزة وإجراءات الشراء", s3_b:"توريد مدعوم بخدمات التركيب وما بعد البيع محلياً", s3_c:"تتوفر الخدمة بعد استكمال التراخيص السعودية اللازمة",
+  s3_cta:"سجّل اهتمامك ←",
+  m_eyebrow:"الصيانة والخدمات الفنية", m_title:"نحافظ على دقة أجهزتك وجاهزيتها",
+  m_lead:"يغطي فريق الصيانة لدينا دورة حياة الجهاز كاملة، من التركيب والتشغيل إلى زيارات الصيانة الوقائية المجدولة والإصلاح العلاجي السريع.",
+  team_t:"فريق الصيانة", team_d:"ينفّذ فريق الصيانة لدينا أعمال التركيب والصيانة الوقائية والإصلاح.",
+  p1:"محمد توفيق", p2:"مصطفى",
+  sc1:"مشاريع التركيب والتشغيل", sc2:"زيارات وعقود الصيانة الوقائية", sc3:"الصيانة العلاجية والإصلاح", sc4:"أنظمة HPLC",
+  sc5:"الكروماتوغرافيا الغازية (GC)", sc6:"الكروماتوغرافيا الأيونية (IC)", sc7:"أجهزة التحليل الطيفي", sc8:"أنظمة الكروماتوغرافيا",
+  sc9:"أنظمة تنقية المياه المخبرية", sc10:"المعايرة وفحوصات الأداء", sc11:"توريد قطع الغيار", sc12:"خطوط الغازات والمرافق المخبرية",
+  m_note:"يتم تأكيد التغطية لكل طراز وشركة مصنّعة عند استلام الطلب.",
+  how_eyebrow:"آلية العمل", how_title:"من الطلب حتى المتابعة",
+  st1:"أرسل طلبك", st1d:"شاركنا الأصناف المطلوبة أو الجهاز والمشكلة عبر النموذج أدناه.",
+  st2:"التقييم وعرض السعر", st2d:"نؤكد المواصفات أو نشخّص الاحتياج ونرسل عرض سعر واضحاً.",
+  st3:"التوريد أو زيارة الصيانة", st3d:"يتم توريد المنتجات، أو ينفّذ فريقنا أعمال التركيب أو الصيانة.",
+  st4:"التقرير والمتابعة", st4d:"تستلم تقرير الخدمة، ونجدول زيارة الصيانة الوقائية التالية حسب الاتفاق.",
+  who_eyebrow:"عملاؤنا", who_title:"خدمات مصممة لمختبرات المملكة",
+  c1:"المستشفيات", c2:"المختبرات الطبية والسريرية", c3:"المراكز البحثية والجامعات", c4:"مختبرات الأدوية وضبط الجودة", c5:"المختبرات الصناعية", c6:"مختبرات المياه والبيئة", c7:"مختبرات فحص الأغذية",
+  w1:"تخصص دقيق", w1d:"تركيزنا على المستهلكات وصيانة الأجهزة يمنحنا خبرة أعمق وسرعة أكبر في الإنجاز.",
+  w2:"فريق فني", w2d:"خبرة عملية في الأجهزة التحليلية، من الكروماتوغرافيا إلى أنظمة المياه المخبرية.",
+  w3:"توريد مدروس", w3d:"منتجات من مصنّعين معروفين، مع توفير الوثائق الفنية عند الطلب.",
+  w4:"عقود مرنة", w4d:"خيارات صيانة تناسب كل مختبر: زيارات منفردة أو خطط صيانة وقائية أو عقود سنوية.",
+  sup_eyebrow:"للمصنّعين والموردين", sup_title:"كن شريكاً لوي لابز في المملكة",
+  sup_lead:"نرحّب بالمصنّعين والموزعين للمستهلكات المخبرية والأجهزة التحليلية والأجهزة الطبية الباحثين عن شريك محلي ملتزم.",
+  sup_a:"وصول مباشر إلى المختبرات والمستشفيات والمنشآت البحثية في المملكة", sup_b:"فريق فني محلي للتركيب والصيانة الوقائية وخدمات ما بعد البيع", sup_c:"إجراءات منظمة لتسجيل الموردين والتوثيق والمتابعة",
+  sup_box_t:"عرّفنا بشركتك", sup_box_d:"أرسل لنا ملف شركتك ومجموعة منتجاتك ورابط الكتالوج. نراجع كل طلب ونتواصل مع الشركاء المناسبين.",
+  sup_cta:"أرسل طلب شراكة", sup_note:"يخضع توزيع الأجهزة الطبية المنظَّمة لمتطلبات الهيئة العامة للغذاء والدواء (SFDA).",
+  dl_eyebrow:"التنزيلات", dl_title:"وثائق الشركة", dl_lead:"وثائق معتمدة للعملاء والموردين. تتم مشاركة الوثائق الأخرى عند الطلب.",
+  dl1:"نبذة عن الشركة (بالإنجليزية)", dl1m:"صفحتان · الخدمات ونطاق الصيانة وبيانات التواصل",
+  dl2:"نبذة عن الشركة (بالعربية)", dl2m:"صفحتان · النسخة العربية", dl_btn:"تنزيل",
+  dl3:"وثائق التسجيل (السجل التجاري، ضريبة القيمة المضافة)", dl3m:"ستُنشر هنا فور صدورها", pending:"قيد الإصدار",
+  dl4:"كتالوجات المنتجات وقوائم الأسعار", dl4m:"تُرسل عند الطلب حسب احتياجك", dl_req:"اطلب",
+  ct_eyebrow:"تواصل معنا", ct_title:"اطلب عرض سعر أو زيارة صيانة", ct_lead:"أخبرنا بما تحتاجه وسيتواصل معك فريقنا.",
+  k_loc:"الموقع", v_loc:"الرياض، المملكة العربية السعودية", k_email:"البريد الإلكتروني", k_phone:"الهاتف", k_cr:"السجل التجاري", k_vat:"الرقم الضريبي",
+  f_type:"نوع الطلب",
+  o_quote:"عرض سعر: مستهلكات مخبرية", o_service:"صيانة أو زيارة فنية", o_install:"مشروع تركيب", o_ppm:"عقد صيانة وقائية / صيانة",
+  o_equipment:"توريد أجهزة (تسجيل اهتمام)", o_catalogue:"طلب كتالوج أو قائمة أسعار", o_supplier:"شراكة مورد / مصنّع", o_other:"أخرى",
+  f_name:"الاسم الكامل", f_org:"الجهة", f_email:"البريد الإلكتروني", f_phone:"الهاتف / واتساب", f_city:"المدينة",
+  f_ref:"طراز الجهاز أو أكواد الأصناف", f_msg:"تفاصيل الطلب",
+  f_msg_ph:"الأصناف والكميات، أو وصف مشكلة الجهاز، والمواعيد المفضلة للزيارة، إلخ.",
+  f_send:"إرسال الطلب", f_privacy:"نستخدم بياناتك فقط للرد على هذا الطلب.",
+  f_tag:"دقة المورد.. وكفاءة الصيانة", ft_links:"روابط", rights:"جميع الحقوق محفوظة."
+};
+const MSG = {
+  en:{tbd:"To be announced", req:"Please fill in all required fields with a valid email.", opened:"Your email app should now open with your request filled in. Please press Send there. If nothing opened, copy the text below and email it to us.", sent:"Thank you. Your request has been sent and our team will contact you.", noEmail:"Online requests open soon. Please save the text below and send it to us once our contact details are published here.", fail:"Sorry, the request could not be sent. Please try again later.", subj:"WELABS website request", lang:"English", fl:"Riyadh, Kingdom of Saudi Arabia"},
+  ar:{tbd:"يُعلن قريباً", req:"يرجى تعبئة جميع الحقول المطلوبة وإدخال بريد إلكتروني صحيح.", opened:"سيُفتح تطبيق البريد لديك وفيه طلبك جاهزاً. يرجى الضغط على إرسال هناك. إن لم يُفتح، انسخ النص أدناه وأرسله إلينا.", sent:"شكراً لك. تم إرسال طلبك وسيتواصل معك فريقنا.", noEmail:"سيتاح إرسال الطلبات عبر الموقع قريباً. يرجى حفظ النص أدناه وإرساله إلينا فور نشر بيانات التواصل هنا.", fail:"عذراً، تعذّر إرسال الطلب. يرجى المحاولة لاحقاً.", subj:"طلب من موقع وي لابز", lang:"العربية", fl:"الرياض، المملكة العربية السعودية"}
+};
+
+const EN = {}; // filled from the page's original English
+let lang = "en";
+function t(k){ return MSG[lang][k]; }
+
+function fillConfig(){
+  const tbd = '<span class="tbd">'+t('tbd')+'</span>';
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  document.getElementById('cEmail').innerHTML = CONFIG.email ? '<a href="mailto:'+esc(CONFIG.email)+'" dir="ltr">'+esc(CONFIG.email)+'</a>' : tbd;
+  document.getElementById('cPhone').innerHTML = CONFIG.phone ? '<a href="tel:'+esc(CONFIG.phone.replace(/\s/g,''))+'" dir="ltr">'+esc(CONFIG.phone)+'</a>' : tbd;
+  document.getElementById('cCR').innerHTML  = CONFIG.cr  ? '<span dir="ltr">'+esc(CONFIG.cr)+'</span>'  : tbd;
+  document.getElementById('cVAT').innerHTML = CONFIG.vat ? '<span dir="ltr">'+esc(CONFIG.vat)+'</span>' : tbd;
+  document.getElementById('fEmail').innerHTML = CONFIG.email ? '<a href="mailto:'+esc(CONFIG.email)+'" dir="ltr">'+esc(CONFIG.email)+'</a>' : '';
+  document.getElementById('fLegal').innerHTML = (CONFIG.cr ? (lang==='ar'?'السجل التجاري ':'CR ')+esc(CONFIG.cr) : '') + (CONFIG.vat ? ' · '+(lang==='ar'?'الرقم الضريبي ':'VAT ')+esc(CONFIG.vat) : '');
+}
+
+function setLang(l){
+  lang = l;
+  const html = document.documentElement;
+  html.lang = l; html.dir = (l === 'ar') ? 'rtl' : 'ltr';
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.dataset.i18n;
+    if (!(k in EN)) EN[k] = el.innerHTML;
+    el.innerHTML = (l === 'ar' && AR[k]) ? AR[k] : EN[k];
+  });
+  document.querySelectorAll('[data-ph]').forEach(el => {
+    if (!el.dataset.phen) el.dataset.phen = el.placeholder;
+    el.placeholder = (l === 'ar') ? AR[el.dataset.ph] : el.dataset.phen;
+  });
+  document.getElementById('langBtn').textContent = (l === 'ar') ? 'English' : 'العربية';
+  document.title = (l === 'ar') ? 'وي لابز | المستهلكات المخبرية وصيانة الأجهزة، المملكة العربية السعودية' : 'WELABS | Laboratory Consumables & Instrument Maintenance, Saudi Arabia';
+  fillConfig();
+  try { localStorage.setItem('welabs_lang', l); } catch(e){}
+  const u = new URL(location.href); u.searchParams.set('lang', l); history.replaceState(null, '', u);
+}
+
+document.getElementById('langBtn').addEventListener('click', () => setLang(lang === 'ar' ? 'en' : 'ar'));
+const menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+menuBtn.addEventListener('click', () => { const o = nav.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); });
+nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); menuBtn.setAttribute('aria-expanded', false); }));
+
+// links that preselect the request type
+document.querySelectorAll('a[data-type]').forEach(a => a.addEventListener('click', () => {
+  document.getElementById('f_type').value = a.dataset.type === 'quote' ? 'quote' : a.dataset.type;
+}));
+
+// form
+const form = document.getElementById('reqForm'), notice = document.getElementById('formNotice');
+function show(kind, text, extra){
+  notice.className = 'notice ' + kind;
+  notice.textContent = text;
+  if (extra){ const pre = document.createElement('pre'); pre.style.cssText='white-space:pre-wrap;font:13px/1.5 ui-monospace,monospace;background:#fff;border:1px solid #C9D5E3;border-radius:8px;padding:10px;margin:10px 0 0;direction:ltr;text-align:left'; pre.textContent = extra; notice.appendChild(pre); }
+}
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  if (form.website.value) return; // bot trap
+  const req = ['name','org','email','message'];
+  const bad = req.some(n => !form[n].value.trim()) || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(form.email.value.trim());
+  if (bad){ show('err', t('req')); return; }
+  const typeText = form.type.options[form.type.selectedIndex].text;
+  const lines = [
+    'Request type: ' + typeText,
+    'Name: ' + form.name.value.trim(),
+    'Organisation: ' + form.org.value.trim(),
+    'Email: ' + form.email.value.trim(),
+    'Phone: ' + form.phone.value.trim(),
+    'City: ' + form.city.value.trim(),
+    'Instrument / item codes: ' + form.ref.value.trim(),
+    'Language: ' + t('lang'),
+    '', 'Details:', form.message.value.trim()
+  ];
+  const body = lines.join('\n');
+  const subject = t('subj') + ' – ' + typeText + ' – ' + form.org.value.trim();
+  if (CONFIG.formEndpoint){
+    try {
+      const r = await fetch(CONFIG.formEndpoint, {method:'POST', headers:{'Accept':'application/json','Content-Type':'application/json'}, body: JSON.stringify({_subject:subject, type:typeText, name:form.name.value, organisation:form.org.value, email:form.email.value, phone:form.phone.value, city:form.city.value, reference:form.ref.value, message:form.message.value, language:t('lang')})});
+      if (!r.ok) throw new Error(r.status);
+      form.reset(); show('ok', t('sent'));
+    } catch(err){ show('err', t('fail')); }
+    return;
+  }
+  if (!CONFIG.email){ show('err', t('noEmail'), subject + '\n\n' + body); return; }
+  location.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  show('ok', t('opened'), body);
+});
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+// initial language: ?lang= then saved choice then browser
+(function(){
+  let l = new URL(location.href).searchParams.get('lang');
+  if (!l) { try { l = localStorage.getItem('welabs_lang'); } catch(e){} }
+  if (!l) l = (navigator.language || '').toLowerCase().startsWith('ar') ? 'ar' : 'en';
+  setLang(l === 'ar' ? 'ar' : 'en');
+})();
+</script>
+</body>
+</html>
